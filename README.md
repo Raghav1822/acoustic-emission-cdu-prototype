@@ -1,6 +1,6 @@
 # Acoustic Emission-Enabled Smart CDU Prototype
 
-**Interactive prototype:** [Open the live dashboard](https://raghav1822.github.io/acoustic-emission-cdu-prototype/)
+**Dashboard publication status:** the prototype is implemented, but GitHub Pages is not live yet because Pages has not been enabled for this repository. The deployment workflow is ready and will attempt to enable Pages, but the GitHub App used in this session is not authorized to create the Pages site. A repository owner must open **Settings → Pages**, choose **GitHub Actions** as the build/deployment source, then rerun the `Deploy static prototype to GitHub Pages` workflow. The expected live URL is [https://raghav1822.github.io/acoustic-emission-cdu-prototype/](https://raghav1822.github.io/acoustic-emission-cdu-prototype/).
 
 This project reference combines an interactive, static browser dashboard with a MATLAB feature-extraction starting point and an engineering design/validation plan for adding external acoustic-emission (AE) sensing to a pumped two-phase direct-to-chip cooling CDU.
 
