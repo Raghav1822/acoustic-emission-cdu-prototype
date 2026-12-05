@@ -42,7 +42,9 @@ The completed student deliverable should include the assembled and bench-verifie
 
 ## Dashboard demonstration
 
-Open the GitHub Pages dashboard and use the scenario selector and heat-load slider to explore synthetic single-phase, onset, stable two-phase, and off-normal examples. Sensor location is a metadata control; it does not model actual mount response. Exported CSV rows are tagged `SIMULATED_NOT_HARDWARE` and are generated for UI demonstration only, not validation or control use.
+The dashboard includes a loop diagram showing receiver/reservoir → pump → heated cold plate/evaporator → condenser → receiver, with a separate facility-coolant path through the condenser and an external AE/read-only measurement path into synchronized DAQ, MATLAB analysis, and supervisory warnings. Download the diagram as SVG for scalable editing or PNG for easy sharing. This is an illustrative topology; actual CDU plumbing and component arrangement depend on the selected equipment.
+
+Use the scenario selector and heat-load slider to explore synthetic single-phase, onset, stable two-phase, and off-normal examples. Sensor location is a metadata control; it does not model actual mount response. Exported CSV rows are tagged `SIMULATED_NOT_HARDWARE` and are generated for UI demonstration only, not validation or control use.
 
 ## MATLAB starting point
 

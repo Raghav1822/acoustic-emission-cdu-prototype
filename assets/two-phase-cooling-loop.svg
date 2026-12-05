@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 870" role="img" aria-labelledby="title description">
+  <title id="title">Pumped two-phase direct-to-chip cooling loop</title>
+  <desc id="description">An illustrative closed primary coolant loop circulates liquid from a receiver through a pump and heated cold plate. A liquid-vapor mixture flows to a condenser, which returns condensed liquid to the receiver. Facility coolant removes heat at the condenser. External acoustic emission sensors and read-only CDU measurements feed a synchronized data acquisition and supervisory dashboard.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1d2e"/>
+      <stop offset="1" stop-color="#081421"/>
+    </linearGradient>
+    <linearGradient id="node" x2="0" y2="1">
+      <stop offset="0" stop-color="#152a40"/>
+      <stop offset="1" stop-color="#102034"/>
+    </linearGradient>
+    <marker id="arrow-liquid" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#58d2e5"/>
+    </marker>
+    <marker id="arrow-return" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#77aaff"/>
+    </marker>
+    <marker id="arrow-vapor" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#f2ae62"/>
+    </marker>
+    <marker id="arrow-utility" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#64d8b0"/>
+    </marker>
+    <marker id="arrow-heat" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#ff8c70"/>
+    </marker>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#e7f0f9}
+      .muted{fill:#91a7bd}.tiny{font-size:12px}.small{font-size:14px}.body{font-size:16px}.heading{font-size:19px;font-weight:650}.title{font-size:23px;font-weight:700;letter-spacing:.04em}
+      .node{fill:url(#node);stroke:#294159;stroke-width:2}.pipe-liquid{fill:none;stroke:#58d2e5;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.pipe-return{fill:none;stroke:#77aaff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.pipe-vapor{fill:none;stroke:#f2ae62;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.pipe-utility{fill:none;stroke:#64d8b0;stroke-width:4;stroke-dasharray:10 8;stroke-linecap:round}.signal{fill:none;stroke:#a7bacd;stroke-width:2;stroke-dasharray:5 6}.divider{stroke:#263a50;stroke-width:1}
+    </style>
+  </defs>
+  <rect width="1440" height="870" rx="22" fill="url(#background)"/>
+  <path d="M24 96H1416" class="divider"/>
+  <text x="54" y="52" class="title">PUMPED TWO-PHASE DIRECT-TO-CHIP COOLING LOOP</text>
+  <text x="56" y="78" class="small muted">Illustrative system topology · external AE supervision · no control connection to CDU protections</text>
+  <rect x="1212" y="35" width="176" height="32" rx="16" fill="#172b3b" stroke="#38516a"/>
+  <circle cx="1231" cy="51" r="5" fill="#f4bd58"/>
+  <text x="1245" y="55" class="tiny" fill="#f5d69b">REFERENCE DIAGRAM</text>
+
+  <text x="58" y="133" class="tiny muted" letter-spacing="2">PRIMARY COOLANT CIRCUIT</text>
+
+  <path d="M295 340H383" class="pipe-liquid" marker-end="url(#arrow-liquid)"/>
+  <path d="M565 340H662" class="pipe-liquid" marker-end="url(#arrow-liquid)"/>
+  <path d="M787 250V174H1128V247" class="pipe-vapor" marker-end="url(#arrow-vapor)"/>
+  <path d="M1128 415V565H183V416" class="pipe-return" marker-end="url(#arrow-return)"/>
+
+  <text x="305" y="318" class="tiny" fill="#78e4ee">LIQUID SUPPLY</text>
+  <text x="862" y="158" class="small" fill="#ffd09a">HEATED TWO-PHASE RETURN · LIQUID + VAPOR</text>
+  <text x="450" y="594" class="small" fill="#a8c6ff">CONDENSED LIQUID RETURN</text>
+
+  <rect x="75" y="270" width="220" height="146" rx="16" class="node"/>
+  <path d="M100 306H270M100 326H270" stroke="#31536c" stroke-width="2"/>
+  <path d="M100 366H270" stroke="#58d2e5" stroke-width="3" opacity=".8"/>
+  <text x="185" y="294" text-anchor="middle" class="heading">Receiver / reservoir</text>
+  <text x="185" y="351" text-anchor="middle" class="small muted">Liquid inventory</text>
+  <text x="185" y="389" text-anchor="middle" class="tiny muted">Primary-loop buffer</text>
+
+  <rect x="383" y="290" width="182" height="110" rx="16" class="node"/>
+  <circle cx="423" cy="345" r="22" fill="#102c3b" stroke="#58d2e5" stroke-width="2"/>
+  <path d="M415 332 438 345 415 358Z" fill="#58d2e5"/>
+  <text x="483" y="334" text-anchor="middle" class="heading">Primary pump</text>
+  <text x="483" y="360" text-anchor="middle" class="tiny muted">Circulates liquid</text>
+  <text x="483" y="381" text-anchor="middle" class="tiny muted">through cold plate</text>
+
+  <rect x="662" y="250" width="250" height="165" rx="16" class="node"/>
+  <text x="787" y="283" text-anchor="middle" class="heading">Cold plate / evaporator</text>
+  <text x="787" y="307" text-anchor="middle" class="tiny muted">Microchannels · local boiling region</text>
+  <path d="M700 333h25v20h25v-20h25v20h25v-20h25v20h25v-20h25" fill="none" stroke="#58d2e5" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="681" cy="270" r="12" fill="#362b1b" stroke="#f4bd58" stroke-width="2"/>
+  <text x="681" y="274" text-anchor="middle" class="tiny" fill="#ffe1a3">AE</text>
+  <circle cx="893" cy="270" r="12" fill="#362b1b" stroke="#f4bd58" stroke-width="2"/>
+  <text x="893" y="274" text-anchor="middle" class="tiny" fill="#ffe1a3">AE</text>
+  <text x="661" y="233" class="tiny" fill="#f4d28e">AE-1 · clamp-on</text>
+  <text x="843" y="233" class="tiny" fill="#f4d28e">AE-2 · clamp-on</text>
+
+  <rect x="1010" y="250" width="240" height="165" rx="16" class="node"/>
+  <text x="1130" y="287" text-anchor="middle" class="heading">Condenser / heat exchanger</text>
+  <text x="1130" y="313" text-anchor="middle" class="tiny muted">Rejects heat from primary loop</text>
+  <path d="M1065 339h32l20 20 20-20 20 20 20-20 20 20h30" fill="none" stroke="#77aaff" stroke-width="4" stroke-linejoin="round"/>
+  <text x="1130" y="390" text-anchor="middle" class="tiny muted">Vapor condenses back to liquid</text>
+
+  <path d="M610 340V386" class="signal"/>
+  <circle cx="610" cy="340" r="7" fill="#64d8b0" stroke="#07111e" stroke-width="3"/>
+  <rect x="574" y="386" width="72" height="26" rx="7" fill="#123329" stroke="#2f725d"/>
+  <text x="610" y="404" text-anchor="middle" class="tiny" fill="#8de5c4">T · P · FLOW</text>
+  <text x="610" y="430" text-anchor="middle" class="tiny muted">Read-only taps</text>
+
+  <path d="M1250 308H1290" class="pipe-utility" marker-end="url(#arrow-utility)"/>
+  <path d="M1290 367H1250" class="pipe-utility" marker-end="url(#arrow-utility)"/>
+  <rect x="1290" y="282" width="132" height="110" rx="14" fill="#102b2b" stroke="#2c6858" stroke-width="2"/>
+  <text x="1356" y="316" text-anchor="middle" class="small" fill="#a0efd0">Facility</text>
+  <text x="1356" y="338" text-anchor="middle" class="small" fill="#a0efd0">coolant</text>
+  <text x="1356" y="366" text-anchor="middle" class="tiny muted">Secondary loop</text>
+  <text x="1257" y="296" text-anchor="end" class="tiny" fill="#8de5c4">WATER IN</text>
+  <text x="1257" y="388" text-anchor="end" class="tiny" fill="#8de5c4">WATER OUT</text>
+
+  <rect x="692" y="465" width="190" height="72" rx="12" fill="#35251e" stroke="#a9543e" stroke-width="2"/>
+  <text x="787" y="494" text-anchor="middle" class="heading" fill="#ffc5a2">Chip / heater</text>
+  <text x="787" y="518" text-anchor="middle" class="tiny muted">Applied thermal load</text>
+  <path d="M787 465V423" fill="none" stroke="#ff8c70" stroke-width="5" marker-end="url(#arrow-heat)"/>
+  <text x="803" y="449" class="tiny" fill="#ffad8e">HEAT IN</text>
+
+  <g transform="translate(86 625)">
+    <path d="M0 0H44" class="pipe-liquid" marker-end="url(#arrow-liquid)"/>
+    <text x="56" y="5" class="tiny">Liquid supply</text>
+    <path d="M220 0H264" class="pipe-vapor" marker-end="url(#arrow-vapor)"/>
+    <text x="276" y="5" class="tiny">Heated two-phase mixture</text>
+    <path d="M522 0H566" class="pipe-return" marker-end="url(#arrow-return)"/>
+    <text x="578" y="5" class="tiny">Condensed liquid return</text>
+    <path d="M852 0H896" class="pipe-utility" marker-end="url(#arrow-utility)"/>
+    <text x="908" y="5" class="tiny">Facility coolant · secondary loop</text>
+  </g>
+
+  <rect x="72" y="660" width="1296" height="150" rx="16" fill="#0c1a28" stroke="#263b50" stroke-width="2"/>
+  <text x="100" y="692" class="small" fill="#dbe8f5" letter-spacing="1.5">SUPERVISORY MEASUREMENT PATH · READ ONLY</text>
+  <text x="100" y="716" class="tiny muted">External AE sensing adds local boiling-condition information alongside CDU process signals; it never drives the pump or safety controls.</text>
+
+  <rect x="105" y="742" width="204" height="48" rx="10" fill="#19283a" stroke="#53677d"/>
+  <text x="207" y="762" text-anchor="middle" class="small">AE sensors + CDU taps</text>
+  <text x="207" y="780" text-anchor="middle" class="tiny muted">AE · temperature · pressure · flow</text>
+  <path d="M309 766H350" class="signal" marker-end="url(#arrow-return)"/>
+  <rect x="350" y="742" width="194" height="48" rx="10" fill="#19283a" stroke="#53677d"/>
+  <text x="447" y="762" text-anchor="middle" class="small">Condition + synchronize</text>
+  <text x="447" y="780" text-anchor="middle" class="tiny muted">Signal conditioning · shared timebase</text>
+  <path d="M544 766H585" class="signal" marker-end="url(#arrow-return)"/>
+  <rect x="585" y="742" width="174" height="48" rx="10" fill="#19283a" stroke="#53677d"/>
+  <text x="672" y="762" text-anchor="middle" class="small">DAQ + data log</text>
+  <text x="672" y="780" text-anchor="middle" class="tiny muted">Raw waveforms + CDU channels</text>
+  <path d="M759 766H800" class="signal" marker-end="url(#arrow-return)"/>
+  <rect x="800" y="742" width="205" height="48" rx="10" fill="#19283a" stroke="#53677d"/>
+  <text x="902" y="762" text-anchor="middle" class="small">MATLAB feature extraction</text>
+  <text x="902" y="780" text-anchor="middle" class="tiny muted">Events · amplitude · spectra</text>
+  <path d="M1005 766H1046" class="signal" marker-end="url(#arrow-return)"/>
+  <rect x="1046" y="742" width="287" height="48" rx="10" fill="#12313b" stroke="#2f7480"/>
+  <text x="1189" y="762" text-anchor="middle" class="small" fill="#aeeef1">Dashboard + advisory warnings</text>
+  <text x="1189" y="780" text-anchor="middle" class="tiny muted">No actuation · existing CDU protections remain in charge</text>
+  <text x="72" y="842" class="tiny muted">Concept only: exact CDU plumbing, receiver/separator arrangement, coolant, sensor positions and operating limits depend on the selected hardware and must be validated.</text>
+</svg>
