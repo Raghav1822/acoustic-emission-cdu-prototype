@@ -9,7 +9,8 @@ This project reference combines an interactive, static browser dashboard with a 
 - Synthetic readings for inlet/outlet temperature, pressure, mass flow, heat load, and acoustic indicators.
 - Interactive single-phase, boiling-onset, stable two-phase, and simulated off-normal scenarios; heat-load and sensor-position controls.
 - Closed-loop diagram showing liquid supply, heated two-phase return, condenser, facility coolant, cold-plate AE sensors, and the read-only DAQ/MATLAB/dashboard path.
-- Diagram downloads as SVG (scalable/editable) or PNG (convenient image sharing).
+- CAD-style isometric layout inspired by the provided loop reference, with receiver, condenser, pump, cold-plate fixture, and connecting pipes.
+- Both diagrams download as SVG (scalable/editable) or PNG (convenient image sharing).
 - Rolling trend chart, derived-feature cards, advisory-state demonstration, local event log, and CSV export.
 - MATLAB example features: RMS/peak, thresholded event count/rate, spectral centroid, dominant frequency, and high-band power fraction.
 
@@ -23,6 +24,7 @@ Read [the integrated design, interfaces, assembly concept, and validation plan](
 
 - `index.html` — dependency-free dashboard simulation for GitHub Pages.
 - `assets/two-phase-cooling-loop.svg` — standalone downloadable loop and instrumentation diagram.
+- `assets/two-phase-loop-isometric.svg` — standalone CAD-style isometric layout concept.
 - `docs/engineering-design.md` — integrated prototype concept and next-semester build/verification requirements.
 - `matlab/ae_feature_extraction.m` — MATLAB starter feature extraction for a waveform frame.
 - `matlab/README.md` — usage and limitations.

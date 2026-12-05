@@ -42,7 +42,7 @@ The completed student deliverable should include the assembled and bench-verifie
 
 ## Dashboard demonstration
 
-The dashboard includes a loop diagram showing receiver/reservoir → pump → heated cold plate/evaporator → condenser → receiver, with a separate facility-coolant path through the condenser and an external AE/read-only measurement path into synchronized DAQ, MATLAB analysis, and supervisory warnings. Download the diagram as SVG for scalable editing or PNG for easy sharing. This is an illustrative topology; actual CDU plumbing and component arrangement depend on the selected equipment.
+The dashboard includes a loop diagram showing receiver/reservoir → pump → heated cold plate/evaporator → condenser → receiver, with a separate facility-coolant path through the condenser and an external AE/read-only measurement path into synchronized DAQ, MATLAB analysis, and supervisory warnings. It also includes a CAD-style isometric assembly concept based on the provided visual reference: receiver, finned condenser, horizontal pump, central cold-plate/heater fixture, connecting pipes, and an external AE sensor. Download either illustration as SVG for scalable editing or PNG for easy sharing. The isometric image is a conceptual replication, not manufacturing CAD; actual CDU plumbing, component mapping, dimensions, and mount details must be confirmed against the real rig before fabrication.
 
 Use the scenario selector and heat-load slider to explore synthetic single-phase, onset, stable two-phase, and off-normal examples. Sensor location is a metadata control; it does not model actual mount response. Exported CSV rows are tagged `SIMULATED_NOT_HARDWARE` and are generated for UI demonstration only, not validation or control use.
 

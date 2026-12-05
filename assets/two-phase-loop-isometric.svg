@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 820" role="img" aria-labelledby="title description">
+  <title id="title">Isometric concept of a pumped two-phase cooling loop assembly</title>
+  <desc id="description">A CAD-style isometric assembly on a base plate, inspired by the supplied loop image. A vertical receiver, finned condenser, horizontal pump, and central cold-plate test fixture are connected by metal coolant pipes. External AE sensors are mounted beside the cold plate, with a small monitoring DAQ module. Callouts identify an illustrative liquid supply, two-phase return, and condensed-liquid return. Hardware geometry and component mapping must be checked against the actual rig.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f9fb"/>
+      <stop offset="1" stop-color="#e7ebf1"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#737987"/>
+      <stop offset=".48" stop-color="#a9afbd"/>
+      <stop offset="1" stop-color="#737987"/>
+    </linearGradient>
+    <linearGradient id="steelDark" x2="1">
+      <stop offset="0" stop-color="#606673"/>
+      <stop offset="1" stop-color="#858b98"/>
+    </linearGradient>
+    <linearGradient id="pipe" x2="0" y2="1">
+      <stop offset="0" stop-color="#9298a5"/>
+      <stop offset=".48" stop-color="#d1d5dd"/>
+      <stop offset="1" stop-color="#7e8490"/>
+    </linearGradient>
+    <linearGradient id="plate" x2="0" y2="1">
+      <stop offset="0" stop-color="#aeb4c2"/>
+      <stop offset="1" stop-color="#858c9b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="7"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow-blue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0 0 9 4.5 0 9Z" fill="#2589ac"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0 0 9 4.5 0 9Z" fill="#d77839"/>
+    </marker>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#283444}
+      .title{font-size:23px;font-weight:700;letter-spacing:.03em}.subtitle{font-size:13px;fill:#5e6877}
+      .callout{font-size:14px;font-weight:650}.sub{font-size:11px;fill:#5e6877}.tiny{font-size:10px;font-weight:650;letter-spacing:.06em}
+      .edge{stroke:#4e5562;stroke-width:2}.leader{fill:none;stroke:#596474;stroke-width:1.6}.pipe{fill:none;stroke:#5a606b;stroke-width:21;stroke-linecap:round;stroke-linejoin:round}.pipeHi{fill:none;stroke:url(#pipe);stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1260" height="820" rx="18" fill="url(#bg)"/>
+  <text x="50" y="52" class="title">PUMPED TWO-PHASE COOLING LOOP</text>
+  <text x="52" y="77" class="subtitle">Isometric hardware-layout concept · adapted to the supplied assembly reference</text>
+  <rect x="1015" y="35" width="195" height="32" rx="16" fill="#fff" stroke="#c3cad4"/>
+  <circle cx="1033" cy="51" r="5" fill="#d69a3c"/>
+  <text x="1046" y="55" class="tiny">CONCEPT · NOT TO SCALE</text>
+
+  <ellipse cx="626" cy="674" rx="465" ry="78" fill="#394150" opacity=".12"/>
+
+  <g filter="url(#shadow)">
+    <path d="M70 494 392 296 1176 512 572 780Z" fill="#737a89" stroke="#565d6a" stroke-width="2"/>
+    <path d="M70 480 392 282 1176 498 572 766Z" fill="url(#plate)" stroke="#555c69" stroke-width="2.5"/>
+    <path d="M70 480 70 495 572 781 572 766Z" fill="#727987" stroke="#555c69" stroke-width="2"/>
+    <path d="M572 766 1176 498 1176 513 572 781Z" fill="#686f7d" stroke="#555c69" stroke-width="2"/>
+  </g>
+
+  <g fill="#555c68" stroke="#3f4652" stroke-width="1">
+    <path d="M370 303h20v73h-20z"/><path d="M489 340h20v42h-20z"/>
+    <path d="M370 370h38v10h-38z"/><path d="M479 376h40v10h-40z"/>
+    <path d="M328 429h42v12h-42z"/><path d="M449 489h42v12h-42z"/>
+    <path d="M740 507h42v12h-42z"/><path d="M894 565h42v12h-42z"/>
+    <path d="M755 283h28v12h-28z"/><path d="M1000 398h30v12h-30z"/>
+  </g>
+
+  <g fill="none" stroke="#444b58" stroke-width="2">
+    <path d="M373 382 372 397 242 474 218 459" class="pipe"/>
+    <path d="M373 382 372 397 242 474 218 459" class="pipeHi"/>
+    <path d="M420 452 467 477 528 523" class="pipe"/>
+    <path d="M420 452 467 477 528 523" class="pipeHi"/>
+    <path d="M720 544 785 579 893 542 1008 579" class="pipe"/>
+    <path d="M720 544 785 579 893 542 1008 579" class="pipeHi"/>
+    <path d="M1018 323 946 276 833 232 508 178" class="pipe"/>
+    <path d="M1018 323 946 276 833 232 508 178" class="pipeHi"/>
+  </g>
+
+  <g>
+    <path d="M322 426 305 436 262 460" fill="none" stroke="#2589ac" stroke-width="4" marker-end="url(#arrow-blue)"/>
+    <path d="M450 467 491 494" fill="none" stroke="#2589ac" stroke-width="4" marker-end="url(#arrow-blue)"/>
+    <path d="M763 566 814 567" fill="none" stroke="#d77839" stroke-width="4" marker-end="url(#arrow-orange)"/>
+    <path d="M968 560 1016 576" fill="none" stroke="#2589ac" stroke-width="4" marker-end="url(#arrow-blue)"/>
+    <path d="M888 253 837 235" fill="none" stroke="#2589ac" stroke-width="4" marker-end="url(#arrow-blue)"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M392 102a56 25 0 0 1 112 0v237a56 25 0 0 1-112 0Z" fill="url(#steel)" class="edge"/>
+    <ellipse cx="448" cy="102" rx="56" ry="25" fill="#b9bfcb" stroke="#4e5562" stroke-width="2"/>
+    <path d="M392 339a56 25 0 0 0 112 0" fill="#777e8c" stroke="#4e5562" stroke-width="2"/>
+    <path d="M419 126v190M435 119v207M481 119v207" stroke="#c4c9d2" stroke-width="2" opacity=".3"/>
+    <ellipse cx="448" cy="101" rx="37" ry="13" fill="#c6cbd4" opacity=".45"/>
+    <path d="M496 151h15" stroke="#4e5562" stroke-width="22" stroke-linecap="round"/>
+    <path d="M496 151h15" stroke="url(#pipe)" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M781 281 846 246 1088 364 1021 401Z" fill="#c3c8d1" stroke="#505764" stroke-width="2"/>
+    <path d="M781 281 1021 401 1021 605 781 485Z" fill="#858c9a" stroke="#505764" stroke-width="2"/>
+    <path d="M1021 401 1088 364 1088 565 1021 605Z" fill="#686f7d" stroke="#505764" stroke-width="2"/>
+    <g fill="none" stroke="#c4c9d2" stroke-width="4" opacity=".92">
+      <path d="m796 310 209 104"/><path d="m796 326 209 104"/><path d="m796 342 209 104"/>
+      <path d="m796 358 209 104"/><path d="m796 374 209 104"/><path d="m796 390 209 104"/>
+      <path d="m796 406 209 104"/><path d="m796 422 209 104"/><path d="m796 438 209 104"/>
+      <path d="m796 454 209 104"/>
+    </g>
+    <g fill="none" stroke="#626977" stroke-width="1.5" opacity=".8">
+      <path d="m796 314 209 104"/><path d="m796 330 209 104"/><path d="m796 346 209 104"/>
+      <path d="m796 362 209 104"/><path d="m796 378 209 104"/><path d="m796 394 209 104"/>
+      <path d="m796 410 209 104"/><path d="m796 426 209 104"/><path d="m796 442 209 104"/>
+      <path d="m796 458 209 104"/>
+    </g>
+    <path d="M1018 323h18" stroke="#4e5562" stroke-width="22" stroke-linecap="round"/>
+    <path d="M1018 323h18" stroke="url(#pipe)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M1007 579h22" stroke="#4e5562" stroke-width="22" stroke-linecap="round"/>
+    <path d="M1007 579h22" stroke="url(#pipe)" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M190 400 346 321 423 361 267 444Z" fill="#777e8c" stroke="#4e5562" stroke-width="2"/>
+    <path d="M207 393 343 327 397 355 261 422Z" fill="url(#steel)" stroke="#4e5562" stroke-width="2"/>
+    <ellipse cx="207" cy="393" rx="18" ry="34" transform="rotate(63 207 393)" fill="#aeb4c0" stroke="#4e5562" stroke-width="2"/>
+    <ellipse cx="397" cy="355" rx="18" ry="34" transform="rotate(63 397 355)" fill="#858c99" stroke="#4e5562" stroke-width="2"/>
+    <path d="M242 415 235 456M356 359 350 419" stroke="#535a67" stroke-width="13"/>
+    <path d="M223 461h44M338 423h42" stroke="#4c5360" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="237" cy="462" r="5" fill="#c6cbd4" stroke="#454c58"/>
+    <circle cx="255" cy="452" r="5" fill="#c6cbd4" stroke="#454c58"/>
+    <circle cx="354" cy="424" r="5" fill="#c6cbd4" stroke="#454c58"/>
+    <circle cx="372" cy="414" r="5" fill="#c6cbd4" stroke="#454c58"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M508 516 583 476 738 520 662 561Z" fill="#c3c8d1" stroke="#505764" stroke-width="2"/>
+    <path d="M508 516 662 561 662 646 508 601Z" fill="#777e8c" stroke="#505764" stroke-width="2"/>
+    <path d="M662 561 738 520 738 605 662 646Z" fill="#626977" stroke="#505764" stroke-width="2"/>
+    <path d="M532 492 572 470 710 510 670 532Z" fill="#959ba8" stroke="#4e5562" stroke-width="2"/>
+    <path d="M532 492v113M572 470v113M670 532v112M710 510v111" stroke="#4e5562" stroke-width="15"/>
+    <path d="M524 488 575 460 718 502 667 530Z" fill="#aeb4c0" stroke="#4e5562" stroke-width="2"/>
+    <path d="M565 542 622 512 682 529 624 561Z" fill="#505866" stroke="#3e4550" stroke-width="2"/>
+    <path d="M573 541v35a29 16 0 0 0 58 0v-35" fill="url(#steelDark)" stroke="#424955" stroke-width="2"/>
+    <ellipse cx="602" cy="541" rx="29" ry="16" fill="#aab0bc" stroke="#444b57" stroke-width="2"/>
+    <path d="M517 600 669 644M570 466 710 506" stroke="#d2d6dd" stroke-width="3" opacity=".55"/>
+    <circle cx="548" cy="608" r="6" fill="#c9ced6" stroke="#4d5460"/>
+    <circle cx="647" cy="638" r="6" fill="#c9ced6" stroke="#4d5460"/>
+  </g>
+
+  <g>
+    <circle cx="679" cy="534" r="11" fill="#f3c35f" stroke="#6b5524" stroke-width="3"/>
+    <circle cx="692" cy="542" r="4" fill="#fff2c9"/>
+    <path d="M689 526 747 478" class="leader"/>
+    <rect x="721" y="451" width="166" height="28" rx="7" fill="#fff" stroke="#b9c1cc"/>
+    <text x="733" y="470" class="tiny">EXTERNAL AE SENSOR</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M866 628 912 603 971 619 925 645Z" fill="#b6bdc8" stroke="#535a66" stroke-width="2"/>
+    <path d="M866 628 925 645v41l-59-17Z" fill="#747b89" stroke="#535a66" stroke-width="2"/>
+    <path d="M925 645 971 619v42l-46 25Z" fill="#626977" stroke="#535a66" stroke-width="2"/>
+    <rect x="883" y="638" width="20" height="12" rx="2" transform="rotate(16 883 638)" fill="#263d50"/>
+    <circle cx="891" cy="644" r="3" fill="#64d8b0"/>
+    <text x="919" y="700" class="tiny" text-anchor="middle">DAQ / CONDITIONING</text>
+  </g>
+
+  <g>
+    <path d="M311 163 350 163 392 180" class="leader"/>
+    <rect x="82" y="126" width="231" height="48" rx="8" fill="#fff" stroke="#b9c1cc"/>
+    <text x="98" y="147" class="callout">Receiver / reservoir</text>
+    <text x="98" y="164" class="sub">Primary liquid inventory</text>
+
+    <path d="M209 326 177 289 133 278" class="leader"/>
+    <rect x="50" y="231" width="183" height="50" rx="8" fill="#fff" stroke="#b9c1cc"/>
+    <text x="65" y="252" class="callout">Primary pump</text>
+    <text x="65" y="269" class="sub">Circulates coolant</text>
+
+    <path d="M989 254 1011 211 1038 196" class="leader"/>
+    <rect x="1015" y="130" width="198" height="55" rx="8" fill="#fff" stroke="#b9c1cc"/>
+    <text x="1030" y="152" class="callout">Condenser / radiator</text>
+    <text x="1030" y="170" class="sub">Rejects heat to facility coolant</text>
+
+    <path d="M553 654 502 705 431 705" class="leader"/>
+    <rect x="250" y="682" width="234" height="53" rx="8" fill="#fff" stroke="#b9c1cc"/>
+    <text x="265" y="703" class="callout">Cold plate + test fixture</text>
+    <text x="265" y="721" class="sub">Heater / chip applies heat load</text>
+  </g>
+
+  <g>
+    <rect x="69" y="754" width="1122" height="42" rx="10" fill="#fff" stroke="#c4cad3"/>
+    <path d="M90 775h45" stroke="#2589ac" stroke-width="4" marker-end="url(#arrow-blue)"/>
+    <text x="145" y="779" class="tiny">LIQUID SUPPLY</text>
+    <path d="M286 775h45" stroke="#d77839" stroke-width="4" marker-end="url(#arrow-orange)"/>
+    <text x="341" y="779" class="tiny">TWO-PHASE RETURN</text>
+    <path d="M506 775h45" stroke="#2589ac" stroke-width="4" marker-end="url(#arrow-blue)"/>
+    <text x="561" y="779" class="tiny">CONDENSED LIQUID</text>
+    <circle cx="742" cy="775" r="7" fill="#f3c35f" stroke="#6b5524" stroke-width="2"/>
+    <text x="757" y="779" class="tiny">AE SENSOR · CLAMP-ON</text>
+    <text x="1008" y="779" class="tiny" fill="#5e6877">ILLUSTRATIVE · VERIFY ACTUAL PIPING</text>
+  </g>
+</svg>
