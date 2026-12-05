@@ -1,2 +1,26 @@
-# acoustic-emission-cdu-prototype
-Interactive supervisory monitoring prototype for acoustic emission-enabled pumped two-phase CDU cooling.
+# Acoustic Emission-Enabled Smart CDU Prototype
+
+**Interactive prototype:** [Open the live dashboard](https://raghav1822.github.io/acoustic-emission-cdu-prototype/)
+
+This project reference combines an interactive, static browser dashboard with a MATLAB feature-extraction starting point and an engineering design/validation plan for adding external acoustic-emission (AE) sensing to a pumped two-phase direct-to-chip cooling CDU.
+
+## What the prototype demonstrates
+
+- Synthetic readings for inlet/outlet temperature, pressure, mass flow, heat load, and acoustic indicators.
+- Interactive single-phase, boiling-onset, stable two-phase, and simulated off-normal scenarios; heat-load and sensor-position controls.
+- Rolling trend chart, derived-feature cards, advisory-state demonstration, local event log, and CSV export.
+- MATLAB example features: RMS/peak, thresholded event count/rate, spectral centroid, dominant frequency, and high-band power fraction.
+
+**Important:** The web dashboard is a UI simulation, not connected to a CDU or AE hardware. Its generated values, scenario labels, and CSV are synthetic; they do not prove boiling detection or safe operation. It is not a replacement for CDU controls, interlocks, or lab operating procedures. The MATLAB function is offline starter code, not a real-time acquisition or safety application.
+
+## Engineering reference
+
+Read [the integrated design, interfaces, assembly concept, and validation plan](docs/engineering-design.md) before treating this as a build reference. Hardware parameters, calibration, alert limits, and operating envelopes remain to be established for the selected equipment with the responsible lab engineer. Keep the module read-only; never bypass existing protections.
+
+## Repository map
+
+- `index.html` — dependency-free dashboard simulation for GitHub Pages.
+- `docs/engineering-design.md` — integrated prototype concept and next-semester build/verification requirements.
+- `matlab/ae_feature_extraction.m` — MATLAB starter feature extraction for a waveform frame.
+- `matlab/README.md` — usage and limitations.
+- `.github/workflows/pages.yml` — static Pages deployment workflow.
